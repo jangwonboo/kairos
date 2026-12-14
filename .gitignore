@@ -8,6 +8,7 @@ out/
 # 환경 변수 / 비밀키
 .env
 .env.local
+passcode.txt
 *.pem
 *.key
 
